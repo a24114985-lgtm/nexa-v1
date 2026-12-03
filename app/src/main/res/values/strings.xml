@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Nexa</string>
+    <string name="accessibility_description">Lets Nexa read the screen and tap, type and scroll for you, only when you ask it to.</string>
+</resources>
